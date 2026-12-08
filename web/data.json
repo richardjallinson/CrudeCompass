@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:51:52+00:00",
+  "generatedAt": "2026-12-08T22:40:57+00:00",
   "dataThrough": "2026-12-08",
   "isLive": true,
   "version": "v1C",
@@ -17,30 +17,30 @@
   },
   "asOf": "Data through Tue Dec 08 \u00b7 locked 8:00 AM ET",
   "spot": {
-    "last": 81.21,
-    "chg": -1.94,
-    "chgPct": -2.33
+    "last": 82.28,
+    "chg": 0.69,
+    "chgPct": 0.85
   },
   "prediction": {
-    "state": "none",
-    "probability": 0.5202,
-    "rawScore": 0.5418,
-    "nearEven": false,
-    "rangeLow": 79.33,
-    "rangeHigh": 83.09,
-    "rangePct": 2.31,
-    "etfRangePct": 4.62,
-    "instrument": null,
+    "state": "up",
+    "probability": 0.5208,
+    "rawScore": 0.5606,
+    "nearEven": true,
+    "rangeLow": 80.36,
+    "rangeHigh": 84.2,
+    "rangePct": 2.34,
+    "etfRangePct": 4.68,
+    "instrument": "HOU.TO",
     "drivers": [
+      {
+        "label": "Distance from 20-day mean",
+        "dir": "up",
+        "note": "-1.28 sigma from the 20-day mean. Pushing the lean up."
+      },
       {
         "label": "Day of week",
         "dir": "down",
         "note": "+1.0000. Pushing the lean down."
-      },
-      {
-        "label": "Distance from 20-day mean",
-        "dir": "up",
-        "note": "-0.66 sigma from the 20-day mean. Pushing the lean up."
       },
       {
         "label": "Seasonality",
@@ -48,18 +48,18 @@
         "note": "-0.5000. Pushing the lean down."
       },
       {
-        "label": "Managed-money crowding",
-        "dir": "up",
-        "note": "Managed-money net length sits at the 12th percentile of the last three years. Pushing the lean up."
+        "label": "Twenty-day trend",
+        "dir": "down",
+        "note": "-6.06% over the window. Pushing the lean down."
       }
     ],
     "caution": "Resolution happens the next morning, not live at the 2:30 PM ET settlement: the pipeline runs once, before the open. Around scheduled releases the model's read applies to the session as a whole, not to the minutes after the print."
   },
   "briefing": {
-    "headline": "No edge today",
+    "headline": "Leaning up",
     "paragraphs": [
-      "WTI is softer over the past week, -6.0% across five sessions, with realized volatility elevated at 2.3% daily. The model is standing down today: the signals sit too close to even to be worth a call.",
-      "Brent trades $+8.48 against WTI. Managed-money positioning is unusually light, which leaves room for buying (the 12th percentile of the last three years).",
+      "WTI is softer over the past week, -4.8% across five sessions, with realized volatility elevated at 2.3% daily. The model leans to an up close today.",
+      "Brent trades $+8.30 against WTI. Managed-money positioning is unusually light, which leaves room for buying (the 12th percentile of the last three years).",
       "This briefing is assembled directly from the day's feature values \u2014 it says what the inputs say and nothing more. Narrative summaries of news arrive in v1D."
     ],
     "watching": [
@@ -136,11 +136,11 @@
   ],
   "scoreboard": {
     "windowLabel": "Walk-forward validation (out of sample)",
-    "fired": 1620,
-    "standDowns": 2012,
-    "firedRate": 0.446,
-    "accuracy": 0.5432,
-    "baseline": 0.5058,
+    "fired": 1621,
+    "standDowns": 2011,
+    "firedRate": 0.4463,
+    "accuracy": 0.5435,
+    "baseline": 0.5061,
     "baselineLabel": "always guess up",
     "liveAccuracy": 0.381,
     "liveResolved": 21,
@@ -173,7 +173,7 @@
         "band": "50-55%",
         "n": 2152,
         "predicted": 0.5251554983563932,
-        "actual": 0.5195167286245354
+        "actual": 0.5199814126394052
       },
       {
         "band": "55-60%",
