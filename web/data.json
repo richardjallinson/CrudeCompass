@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T01:49:46+00:00",
-  "dataThrough": "2026-12-10",
+  "generatedAt": "2026-12-11T04:51:45+00:00",
+  "dataThrough": "2026-12-11",
   "isLive": true,
   "version": "v1C",
   "limitation": "The pipeline runs once, before the open, so a call is resolved the NEXT morning against the prior settlement rather than live at the 2:30 PM ET close. Prices are same-day closes from Yahoo Finance; the weekly EIA and CFTC series still publish with their normal lags.",
@@ -15,21 +15,21 @@
     },
     "leverage": 2.0
   },
-  "asOf": "Data through Thu Dec 10 \u00b7 locked 8:00 AM ET",
+  "asOf": "Data through Fri Dec 11 \u00b7 locked 8:00 AM ET",
   "spot": {
-    "last": 81.32,
-    "chg": -0.97,
-    "chgPct": -1.18
+    "last": 79.83,
+    "chg": -2.08,
+    "chgPct": -2.54
   },
   "prediction": {
     "state": "none",
-    "probability": 0.5202,
-    "rawScore": 0.5396,
+    "probability": 0.5199,
+    "rawScore": 0.5289,
     "nearEven": false,
-    "rangeLow": 79.42,
-    "rangeHigh": 83.22,
-    "rangePct": 2.34,
-    "etfRangePct": 4.68,
+    "rangeLow": 78.04,
+    "rangeHigh": 81.62,
+    "rangePct": 2.25,
+    "etfRangePct": 4.49,
     "instrument": null,
     "drivers": [
       {
@@ -40,7 +40,7 @@
       {
         "label": "Distance from 20-day mean",
         "dir": "up",
-        "note": "-0.80 sigma from the 20-day mean. Pushing the lean up."
+        "note": "-0.90 sigma from the 20-day mean. Pushing the lean up."
       },
       {
         "label": "Seasonality",
@@ -50,7 +50,7 @@
       {
         "label": "Twenty-day trend",
         "dir": "down",
-        "note": "-4.90% over the window. Pushing the lean down."
+        "note": "-7.70% over the window. Pushing the lean down."
       }
     ],
     "caution": "Resolution happens the next morning, not live at the 2:30 PM ET settlement: the pipeline runs once, before the open. Around scheduled releases the model's read applies to the session as a whole, not to the minutes after the print."
@@ -58,8 +58,8 @@
   "briefing": {
     "headline": "No edge today",
     "paragraphs": [
-      "WTI is softer over the past week, -3.6% across five sessions, with realized volatility elevated at 2.3% daily. The model is standing down today: the signals sit too close to even to be worth a call.",
-      "Brent trades $+8.46 against WTI. Managed-money positioning is unusually light, which leaves room for buying (the 12th percentile of the last three years).",
+      "WTI is softer over the past week, -4.0% across five sessions, with realized volatility elevated at 2.2% daily. The model is standing down today: the signals sit too close to even to be worth a call.",
+      "Brent trades $+8.27 against WTI. Managed-money positioning is unusually light, which leaves room for buying (the 12th percentile of the last three years).",
       "This briefing is assembled directly from the day's feature values \u2014 it says what the inputs say and nothing more. Narrative summaries of news arrive in v1D."
     ],
     "watching": [
@@ -69,22 +69,6 @@
     ]
   },
   "events": [
-    {
-      "day": "Fri",
-      "date": "Dec 11",
-      "time": "1:00 PM ET",
-      "name": "Baker Hughes rig count",
-      "impact": "low",
-      "note": "Weekly US drilling activity. Slow-moving supply signal."
-    },
-    {
-      "day": "Fri",
-      "date": "Dec 11",
-      "time": "3:30 PM ET",
-      "name": "CFTC Commitments of Traders",
-      "impact": "medium",
-      "note": "Managed-money positioning as of Tuesday. The crowding gauge."
-    },
     {
       "day": "Tue",
       "date": "Dec 15",
@@ -132,21 +116,37 @@
       "name": "EIA Weekly Petroleum Status",
       "impact": "high",
       "note": "The week's main event. The surprise against consensus moves price, not the level."
+    },
+    {
+      "day": "Fri",
+      "date": "Dec 25",
+      "time": "1:00 PM ET",
+      "name": "Baker Hughes rig count",
+      "impact": "low",
+      "note": "Weekly US drilling activity. Slow-moving supply signal."
+    },
+    {
+      "day": "Fri",
+      "date": "Dec 25",
+      "time": "3:30 PM ET",
+      "name": "CFTC Commitments of Traders",
+      "impact": "medium",
+      "note": "Managed-money positioning as of Tuesday. The crowding gauge."
     }
   ],
   "scoreboard": {
     "windowLabel": "Walk-forward validation (out of sample)",
-    "fired": 1622,
+    "fired": 1623,
     "standDowns": 2012,
-    "firedRate": 0.4463,
-    "accuracy": 0.5432,
-    "baseline": 0.5058,
+    "firedRate": 0.4465,
+    "accuracy": 0.5428,
+    "baseline": 0.5056,
     "baselineLabel": "always guess up",
     "liveAccuracy": 0.381,
     "liveResolved": 21,
-    "liveStands": 48,
+    "liveStands": 49,
     "liveHits": 8,
-    "liveFiredRate": 0.3043,
+    "liveFiredRate": 0.3,
     "brier": 0.2513,
     "brierBaseline": 0.25,
     "beatsBaseline": true,
@@ -154,26 +154,26 @@
       {
         "band": "0-40%",
         "n": 326,
-        "predicted": 0.3707789001151551,
+        "predicted": 0.3707789001151549,
         "actual": 0.44785276073619634
       },
       {
         "band": "40-45%",
         "n": 352,
-        "predicted": 0.42261268759215587,
+        "predicted": 0.4226126875921557,
         "actual": 0.45738636363636365
       },
       {
         "band": "45-50%",
         "n": 285,
-        "predicted": 0.4781393707593069,
+        "predicted": 0.47813937075930807,
         "actual": 0.5228070175438596
       },
       {
         "band": "50-55%",
-        "n": 2154,
-        "predicted": 0.5251511350511883,
-        "actual": 0.5194986072423399
+        "n": 2155,
+        "predicted": 0.5251489813819428,
+        "actual": 0.5192575406032482
       },
       {
         "band": "55-60%",
@@ -184,20 +184,26 @@
       {
         "band": "60-101%",
         "n": 71,
-        "predicted": 0.7480943747032552,
+        "predicted": 0.7480943747032559,
         "actual": 0.5774647887323944
       }
     ],
     "calibrationNote": "Of days the model put 60-101% on a direction, 58% resolved that way against 75% predicted (71 days). Closer together is better.",
     "scoredCalibrated": true,
-    "scoredDays": 3424,
-    "outOfSampleDays": 3634,
+    "scoredDays": 3425,
+    "outOfSampleDays": 3635,
     "log": [
+      {
+        "date": "2026-12-14",
+        "call": "none",
+        "prob": 0.52,
+        "outcome": "open"
+      },
       {
         "date": "2026-12-11",
         "call": "none",
         "prob": 0.52,
-        "outcome": "open"
+        "outcome": "stand"
       },
       {
         "date": "2026-12-09",
@@ -366,19 +372,13 @@
         "call": "down",
         "prob": 0.467,
         "outcome": "hit"
-      },
-      {
-        "date": "2026-10-26",
-        "call": "none",
-        "prob": 0.506,
-        "outcome": "stand"
       }
     ]
   },
   "sources": [
     {
       "name": "Yahoo Finance \u2014 WTI (CL=F), Brent, dollar index, natural gas",
-      "status": "Live \u00b7 through 2026-12-10"
+      "status": "Live \u00b7 through 2026-12-11"
     },
     {
       "name": "EIA \u2014 crude and Cushing stocks",
@@ -404,7 +404,7 @@
   "model": {
     "kind": "logistic regression (L2, standardized)",
     "features": 24,
-    "trainedThrough": "2026-12-10",
+    "trainedThrough": "2026-12-11",
     "standDownBand": [
       0.45,
       0.55
