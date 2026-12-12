@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:51:45+00:00",
+  "generatedAt": "2026-12-12T04:37:44+00:00",
   "dataThrough": "2026-12-11",
   "isLive": true,
   "version": "v1C",
@@ -17,17 +17,17 @@
   },
   "asOf": "Data through Fri Dec 11 \u00b7 locked 8:00 AM ET",
   "spot": {
-    "last": 79.83,
-    "chg": -2.08,
-    "chgPct": -2.54
+    "last": 76.95,
+    "chg": -4.96,
+    "chgPct": -6.06
   },
   "prediction": {
     "state": "none",
     "probability": 0.5199,
-    "rawScore": 0.5289,
+    "rawScore": 0.5284,
     "nearEven": false,
-    "rangeLow": 78.04,
-    "rangeHigh": 81.62,
+    "rangeLow": 75.22,
+    "rangeHigh": 78.68,
     "rangePct": 2.25,
     "etfRangePct": 4.49,
     "instrument": null,
@@ -58,8 +58,8 @@
   "briefing": {
     "headline": "No edge today",
     "paragraphs": [
-      "WTI is softer over the past week, -4.0% across five sessions, with realized volatility elevated at 2.2% daily. The model is standing down today: the signals sit too close to even to be worth a call.",
-      "Brent trades $+8.27 against WTI. Managed-money positioning is unusually light, which leaves room for buying (the 12th percentile of the last three years).",
+      "WTI is softer over the past week, -7.5% across five sessions, with realized volatility elevated at 2.2% daily. The model is standing down today: the signals sit too close to even to be worth a call.",
+      "Brent trades $+8.27 against WTI. Managed-money positioning is unusually light, which leaves room for buying (the 9th percentile of the last three years).",
       "This briefing is assembled directly from the day's feature values \u2014 it says what the inputs say and nothing more. Narrative summaries of news arrive in v1D."
     ],
     "watching": [
