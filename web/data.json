@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:19:31+00:00",
+  "generatedAt": "2026-12-16T20:28:23+00:00",
   "dataThrough": "2026-12-16",
   "isLive": true,
   "version": "v1C",
@@ -17,17 +17,17 @@
   },
   "asOf": "Data through Wed Dec 16 \u00b7 locked 8:00 AM ET",
   "spot": {
-    "last": 76.43,
-    "chg": 0.35,
-    "chgPct": 0.46
+    "last": 78.82,
+    "chg": 2.74,
+    "chgPct": 3.6
   },
   "prediction": {
     "state": "up",
     "probability": 0.549,
-    "rawScore": 0.5777,
+    "rawScore": 0.5776,
     "nearEven": false,
-    "rangeLow": 74.52,
-    "rangeHigh": 78.34,
+    "rangeLow": 76.85,
+    "rangeHigh": 80.79,
     "rangePct": 2.49,
     "etfRangePct": 4.99,
     "instrument": "HOU.TO",
@@ -58,7 +58,7 @@
   "briefing": {
     "headline": "Leaning up",
     "paragraphs": [
-      "WTI is softer over the past week, -6.8% across five sessions, with realized volatility elevated at 2.5% daily. The model leans to an up close today.",
+      "WTI is softer over the past week, -3.9% across five sessions, with realized volatility elevated at 2.5% daily. The model leans to an up close today.",
       "Brent trades $+7.09 against WTI. Managed-money positioning is unusually light, which leaves room for buying (the 9th percentile of the last three years).",
       "This briefing is assembled directly from the day's feature values \u2014 it says what the inputs say and nothing more. Narrative summaries of news arrive in v1D."
     ],
