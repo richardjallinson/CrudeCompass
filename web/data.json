@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T20:28:23+00:00",
-  "dataThrough": "2026-12-16",
+  "generatedAt": "2026-12-17T17:22:30+00:00",
+  "dataThrough": "2026-12-17",
   "isLive": true,
   "version": "v1C",
   "limitation": "The pipeline runs once, before the open, so a call is resolved the NEXT morning against the prior settlement rather than live at the 2:30 PM ET close. Prices are same-day closes from Yahoo Finance; the weekly EIA and CFTC series still publish with their normal lags.",
@@ -15,37 +15,37 @@
     },
     "leverage": 2.0
   },
-  "asOf": "Data through Wed Dec 16 \u00b7 locked 8:00 AM ET",
+  "asOf": "Data through Thu Dec 17 \u00b7 locked 8:00 AM ET",
   "spot": {
-    "last": 78.82,
-    "chg": 2.74,
-    "chgPct": 3.6
+    "last": 80.96,
+    "chg": 2.62,
+    "chgPct": 3.34
   },
   "prediction": {
-    "state": "up",
-    "probability": 0.549,
-    "rawScore": 0.5776,
+    "state": "none",
+    "probability": 0.5205,
+    "rawScore": 0.5378,
     "nearEven": false,
-    "rangeLow": 76.85,
-    "rangeHigh": 80.79,
-    "rangePct": 2.49,
-    "etfRangePct": 4.99,
-    "instrument": "HOU.TO",
+    "rangeLow": 78.91,
+    "rangeHigh": 83.01,
+    "rangePct": 2.54,
+    "etfRangePct": 5.07,
+    "instrument": null,
     "drivers": [
       {
         "label": "Distance from 20-day mean",
         "dir": "up",
-        "note": "-2.21 sigma from the 20-day mean. Pushing the lean up."
+        "note": "-1.27 sigma from the 20-day mean. Pushing the lean up."
       },
       {
         "label": "Day of week",
-        "dir": "up",
-        "note": "+0.0000. Pushing the lean up."
+        "dir": "down",
+        "note": "+1.0000. Pushing the lean down."
       },
       {
-        "label": "Twenty-day trend",
+        "label": "Brent-WTI spread change",
         "dir": "down",
-        "note": "-11.55% over the window. Pushing the lean down."
+        "note": "$+0.75. Pushing the lean down."
       },
       {
         "label": "Seasonality",
@@ -56,10 +56,10 @@
     "caution": "Resolution happens the next morning, not live at the 2:30 PM ET settlement: the pipeline runs once, before the open. Around scheduled releases the model's read applies to the session as a whole, not to the minutes after the print."
   },
   "briefing": {
-    "headline": "Leaning up",
+    "headline": "No edge today",
     "paragraphs": [
-      "WTI is softer over the past week, -3.9% across five sessions, with realized volatility elevated at 2.5% daily. The model leans to an up close today.",
-      "Brent trades $+7.09 against WTI. Managed-money positioning is unusually light, which leaves room for buying (the 9th percentile of the last three years).",
+      "WTI is softer over the past week, -1.2% across five sessions, with realized volatility elevated at 2.5% daily. The model is standing down today: the signals sit too close to even to be worth a call.",
+      "Brent trades $+7.84 against WTI. Managed-money positioning is unusually light, which leaves room for buying (the 9th percentile of the last three years).",
       "This briefing is assembled directly from the day's feature values \u2014 it says what the inputs say and nothing more. Narrative summaries of news arrive in v1D."
     ],
     "watching": [
@@ -137,16 +137,16 @@
   "scoreboard": {
     "windowLabel": "Walk-forward validation (out of sample)",
     "fired": 1625,
-    "standDowns": 2013,
-    "firedRate": 0.4467,
+    "standDowns": 2014,
+    "firedRate": 0.4466,
     "accuracy": 0.5428,
-    "baseline": 0.5058,
+    "baseline": 0.5059,
     "baselineLabel": "always guess up",
-    "liveAccuracy": 0.3636,
-    "liveResolved": 22,
+    "liveAccuracy": 0.3913,
+    "liveResolved": 23,
     "liveStands": 50,
-    "liveHits": 8,
-    "liveFiredRate": 0.3056,
+    "liveHits": 9,
+    "liveFiredRate": 0.3151,
     "brier": 0.2513,
     "brierBaseline": 0.25,
     "beatsBaseline": true,
@@ -171,9 +171,9 @@
       },
       {
         "band": "50-55%",
-        "n": 2158,
-        "predicted": 0.5251691035735178,
-        "actual": 0.5194624652455978
+        "n": 2159,
+        "predicted": 0.5251669455717826,
+        "actual": 0.5196850393700787
       },
       {
         "band": "55-60%",
@@ -190,14 +190,20 @@
     ],
     "calibrationNote": "Of days the model put 60-101% on a direction, 58% resolved that way against 75% predicted (71 days). Closer together is better.",
     "scoredCalibrated": true,
-    "scoredDays": 3428,
-    "outOfSampleDays": 3638,
+    "scoredDays": 3429,
+    "outOfSampleDays": 3639,
     "log": [
+      {
+        "date": "2026-12-18",
+        "call": "none",
+        "prob": 0.52,
+        "outcome": "open"
+      },
       {
         "date": "2026-12-17",
         "call": "up",
         "prob": 0.549,
-        "outcome": "open"
+        "outcome": "hit"
       },
       {
         "date": "2026-12-16",
@@ -366,19 +372,13 @@
         "call": "none",
         "prob": 0.52,
         "outcome": "stand"
-      },
-      {
-        "date": "2026-10-29",
-        "call": "none",
-        "prob": 0.52,
-        "outcome": "stand"
       }
     ]
   },
   "sources": [
     {
       "name": "Yahoo Finance \u2014 WTI (CL=F), Brent, dollar index, natural gas",
-      "status": "Live \u00b7 through 2026-12-16"
+      "status": "Live \u00b7 through 2026-12-17"
     },
     {
       "name": "EIA \u2014 crude and Cushing stocks",
@@ -404,7 +404,7 @@
   "model": {
     "kind": "logistic regression (L2, standardized)",
     "features": 24,
-    "trainedThrough": "2026-12-16",
+    "trainedThrough": "2026-12-17",
     "standDownBand": [
       0.45,
       0.55
